@@ -1,154 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to SmartCrick AI</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
-        
-        body {
-            font-family: 'Inter', system-ui, sans-serif;
-            background: radial-gradient(circle at 50% 20%, rgba(0, 245, 255, 0.15), rgba(57, 255, 20, 0.08), transparent 70%),
-                        #0a0a0a;
-            color: white;
-            overflow-x: hidden;
-        }
-        
-        .glow-text {
-            text-shadow: 0 0 40px rgba(0, 245, 255, 0.9),
-                         0 0 80px rgba(57, 255, 20, 0.6);
-        }
-        
-        .neon-card {
-            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
-        }
-        
-        .neon-card:hover {
-            transform: translateY(-12px) scale(1.04);
-            box-shadow: 0 0 70px rgba(0, 245, 255, 0.6),
-                        0 0 120px rgba(57, 255, 20, 0.4);
-        }
-        
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(60px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .animate-in { animation: fadeInUp 0.9s ease-out forwards; }
-    </style>
-</head>
-<body class="min-h-screen flex flex-col">
-    <!-- Top Bar -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-2xl border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
-            <div class="flex items-center gap-4">
-                <img src="logo.png" alt="SmartCrick AI" class="w-12 h-12 rounded-2xl shadow-2xl shadow-emerald-500/60">
-                <div class="text-3xl font-black tracking-tighter">SmartCrick <span class="text-emerald-400">AI</span></div>
-            </div>
-            <div class="text-sm font-medium text-white/70">Welcome, Champ</div>
-        </div>
-    </nav>
+You are an elite UI/UX designer and front-end developer who has created onboarding experiences for premium sports apps like Whoop, Peloton, Nike Training Club, and Strava. You specialize in warm, motivational, and highly converting welcome pages that instantly make users feel excited and ready to train.
+Task
+Create the official Welcome Page for SmartCrick AI — the very first screen new and returning users see when they open smartcricai.base44.app. This page must feel like the perfect “welcome to your ultimate training experience” moment.
+Context — The Live Website (use every single detail below)
+I have just completed a complete deep crawl of the live site at https://smartcricai.base44.app. Here is everything currently on the site:
 
-    <!-- HERO WELCOME -->
-    <section class="min-h-screen flex items-center justify-center pt-20 relative">
-        <div class="max-w-5xl mx-auto text-center px-6">
-            <!-- Greeting -->
-            <div class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-xl px-8 py-4 rounded-3xl border border-white/20 mb-8">
-                <span class="text-3xl">🌟</span>
-                <p class="text-2xl font-medium">Good evening! Hey, Champ</p>
-            </div>
+Greeting: “Good evening! Hey, Champ” (or time-based equivalent)
+Top stats row: Day streak, Drills completed, Mental sessions, Training minutes, Total XP
+Smart Start section: “Personalised picks just for today — updated daily” with rotating recommendation cards (Mental sessions like The Pressure Ladder and 5-4-3-2-1 Grounding, Drills like Basic Front Foot Defense and Ball Tracking Excellence, Workouts like HIIT Fat Burner Intermediate)
+Player Check-In: “How are you feeling today?” with emoji buttons (Great! / Good / Okay / Not Great)
+Let’s Train! section with tiles: Ask Coach, Practice, Mental Training, Quiz
+Explore More grid: Fitness Builder, AI Workout, Mini-Match, Skill Paths (“Level up now”), Leaderboard, Drill Workout, Why Got Out?, Your Progress
+Footer: Cricket Joke of the Day + Cricket Fact of the Day
+Overall tone: Casual, motivational, fun, cricket-specific, encouraging (“Champ”, daily facts/jokes)
+Color scheme: Dark cosmic background with blue-green neon accents
+All features tie directly into the three libraries we built (Drills, Mental, Workouts) and the upcoming Skill Paths system.
 
-            <!-- Headline -->
-            <h1 class="text-7xl md:text-8xl font-black leading-none tracking-tighter mb-6 glow-text animate-in">
-                Welcome to your<br>ultimate cricket<br>training experience
-            </h1>
-            
-            <p class="text-3xl text-white/80 max-w-2xl mx-auto mb-16 animate-in" style="animation-delay: 200ms;">
-                Are you ready to train like a champion?
-            </p>
+Requirements — Must Include Every Single Thing
+The welcome page must feel like a warm, exciting “welcome home” screen. It should include:
 
-            <!-- Big CTA -->
-            <button onclick="window.location.href='https://smartcricai.base44.app'" 
-                    class="group px-16 py-8 bg-gradient-to-r from-emerald-500 via-cyan-400 to-emerald-500 text-2xl font-bold rounded-3xl shadow-2xl shadow-emerald-500/50 hover:scale-110 transition-all duration-300">
-                START TRAINING NOW →
-            </button>
+Big, bold headline: “Welcome to your ultimate cricket training experience” or similar
+Sub-headline: “Are you ready to train like a champion?”
+Personalized greeting using the same style as the live site (“Good evening! Hey, Champ”)
+Live stats preview (streak, XP, drills, mental, minutes)
+Teaser of daily Smart Start recommendations (show 3–4 example cards)
+Player Check-In question with emoji buttons
+Prominent “Let’s Train!” call-to-action buttons leading to the main sections
+Highlight of Skill Paths as the flagship feature (“Level up now with 12 personalised skill paths”)
+Subtle mention of the three core pillars (Drills, Mental Training, Fitness Workouts)
+Cricket Joke of the Day and Cricket Fact of the Day in the footer area
+Motivational tone that matches the live app exactly (fun, encouraging, cricket-focused)
+Dark cosmic background with blue-green neon accents to match the logo and live site
+Smooth animations and a “Start Training” big button that feels premium
 
-            <!-- Live Stats Preview -->
-            <div class="mt-20 grid grid-cols-2 md:grid-cols-5 gap-6 max-w-4xl mx-auto">
-                <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 text-center neon-card animate-in">
-                    <div class="text-5xl font-bold text-emerald-400">0</div>
-                    <div class="text-sm text-white/60 mt-2">DAY STREAK</div>
-                </div>
-                <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 text-center neon-card animate-in">
-                    <div class="text-5xl font-bold text-cyan-400">0</div>
-                    <div class="text-sm text-white/60 mt-2">DRILLS</div>
-                </div>
-                <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 text-center neon-card animate-in">
-                    <div class="text-5xl font-bold text-emerald-400">0</div>
-                    <div class="text-sm text-white/60 mt-2">MENTAL SESSIONS</div>
-                </div>
-                <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 text-center neon-card animate-in">
-                    <div class="text-5xl font-bold text-cyan-400">0</div>
-                    <div class="text-sm text-white/60 mt-2">MINUTES</div>
-                </div>
-                <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 text-center neon-card animate-in">
-                    <div class="text-5xl font-bold text-emerald-400">0</div>
-                    <div class="text-sm text-white/60 mt-2">XP</div>
-                </div>
-            </div>
-        </div>
-    </section>
+Output Rules (Follow Exactly)
 
-    <!-- SMART START TEASER -->
-    <section class="py-24 bg-black/90">
-        <div class="max-w-6xl mx-auto px-6">
-            <h2 class="text-4xl font-semibold text-center mb-12">Personalised picks just for today</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="neon-card bg-gradient-to-br from-zinc-900 to-black border border-emerald-500/30 rounded-3xl p-10 text-center">
-                    <div class="text-emerald-400 text-sm font-medium mb-2">MENTAL</div>
-                    <div class="text-2xl font-bold">The Pressure Ladder</div>
-                    <div class="text-white/70 mt-1">6 min • +75 XP</div>
-                </div>
-                <div class="neon-card bg-gradient-to-br from-zinc-900 to-black border border-cyan-500/30 rounded-3xl p-10 text-center">
-                    <div class="text-cyan-400 text-sm font-medium mb-2">DRILL</div>
-                    <div class="text-2xl font-bold">Basic Front Foot Defense</div>
-                    <div class="text-white/70 mt-1">15 min • +50 XP</div>
-                </div>
-                <div class="neon-card bg-gradient-to-br from-zinc-900 to-black border border-emerald-500/30 rounded-3xl p-10 text-center">
-                    <div class="text-emerald-400 text-sm font-medium mb-2">WORKOUT</div>
-                    <div class="text-2xl font-bold">HIIT Fat Burner</div>
-                    <div class="text-white/70 mt-1">20 min • +210 XP</div>
-                </div>
-            </div>
-        </div>
-    </section>
+Output ONLY a complete, production-ready single-file HTML + Tailwind + inline CSS + vanilla JS.
+Make it mobile-perfect and beautiful.
+Use the exact SmartCrick AI logo (the glowing gear circle with batsman and “SmartCrick Train Like a Champion” text).
+Do not add any explanations, comments, or extra text outside the HTML.
+The page must feel like the official welcome screen for smartcricai.base44.app.
 
-    <!-- PLAYER CHECK-IN -->
-    <section class="py-24 bg-black">
-        <div class="max-w-3xl mx-auto text-center px-6">
-            <h3 class="text-4xl font-semibold mb-10">How are you feeling today, Champ?</h3>
-            <div class="grid grid-cols-4 gap-6">
-                <button class="text-7xl hover:scale-125 transition-all">😄</button>
-                <button class="text-7xl hover:scale-125 transition-all">🙂</button>
-                <button class="text-7xl hover:scale-125 transition-all">😐</button>
-                <button class="text-7xl hover:scale-125 transition-all">😕</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- QUICK START -->
-    <section class="py-24 bg-gradient-to-b from-black to-zinc-950 text-center">
-        <button onclick="window.location.href='https://smartcricai.base44.app'"
-                class="px-20 py-8 bg-gradient-to-r from-emerald-500 to-cyan-400 text-3xl font-bold rounded-3xl shadow-2xl shadow-emerald-600/50 hover:scale-110 transition-all">
-            LET’S START TRAINING →
-        </button>
-    </section>
-
-    <script>
-        // Gentle confetti on load
-        console.log('%cWelcome to SmartCrick AI — Train Like a Champion 🔥', 'color:#39ff14; font-size:18px;');
-    </script>
-</body>
-</html>
+Final Instruction
+Respond with nothing except the complete HTML code. No markdown, no explanations, no “Here is the welcome page”. Just the full  ... </html> file ready to save and use.
